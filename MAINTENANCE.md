@@ -9,7 +9,8 @@ This repository powers https://github.com/jxewonkim.
 - The workflow uses the repository's automatic GITHUB_TOKEN; no personal access token is stored.
 - Generated images are provided by https://github.com/yoshi389111/github-profile-3d-contrib.
 - Action dependencies are pinned to commits. Update the pins deliberately when upgrading.
-- No private project names, contact email, credentials, or unverified career claims are included.
+- No credentials or unverified career claims are included. The contact email and the App Store apps CHEDDAR and INHWA (private source) were added at the owner's request on 2026-12-22.
+- The degree is written as expected in February 2027. Change it after it is conferred.
 - Layout reference: https://github.com/yeuljliyn. Introduction and project descriptions are original and based on this account's public projects.
 
 ## Public statistics

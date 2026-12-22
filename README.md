@@ -1,90 +1,58 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" width="100%" alt="JAEWON KIM — Public Health, Statistics & AI">
+  <img src="./assets/header-light.svg" width="100%" alt="JAEWON KIM, Public Health, Statistics and AI">
 </picture>
 
-<p align="center">
-  <b>Public health research, statistical analysis & useful tools.</b><br>
-  보건학 · 통계 분석 · AI 기반 연구 도구
-</p>
+## 김재원
 
-<p align="center">
-  <a href="https://github.com/jxewonkim?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-2563EB?style=flat-square&amp;logo=github&amp;logoColor=white" alt="공개 프로젝트 보기"></a>
-  <a href="https://github.com/jxewonkim/devsift"><img src="https://img.shields.io/badge/Building-DevSift-0F766E?style=flat-square" alt="만들고 있는 프로젝트: DevSift"></a>
-</p>
+임상병리사로 시작해 바이오뱅크에서 연구 데이터를 만들었고, 지금은 R과 SAS로 대규모 코호트 자료를 분석합니다. 반복되는 일은 파이썬과 AI 에이전트로 자동화합니다.
 
-<br>
+> Clinical laboratory scientist turned epidemiology researcher. I built research data at a hospital biobank and now analyze large cohort data with R and SAS. Master's degree in epidemiology and biostatistics expected in February 2027.
 
-### 👋 Hi, I'm Jaewon!
+📮 jxewon.kim@gmail.com
 
-I hold a **master's degree in Public Health** and have conducted research on **cancer incidence among workers** in an **Occupational and Environmental Medicine laboratory**. I primarily work with **R / RStudio and SAS** for statistical analysis, and I also build AI-assisted tools that support research and everyday workflows. I care about clear analysis, thoughtful interpretation, and tools that make research easier. 📊
+## 경력
 
-### Personal stats
+| 기간 | 소속 | 한 일 |
+| :--- | :--- | :--- |
+| 2025.03 ~ 현재 | 한양대학교 직업환경의학연구실<br>학생연구원 | 연구과제 4개 참여. 약 1천만 명 규모 고용보험 원자료 정제와 통계분석, 결과보고서 작성. 파이썬 매칭 프로그램으로 참여자 기록 대조를 월 1회에서 주 1회로 앞당김 |
+| 2021.08 ~ 2025.03 | 명지병원 인체유래물은행<br>연구원 | 표준운영지침서(SOP) 약 300쪽 작성, 질병관리청 개설 허가 대응. 임상정보 제공과 익명화 절차 정립. 분양위원회와 IRB 행정간사 |
+| 2021.02 ~ 2021.08 | 국립암센터<br>임상병리사 | SARS-CoV-2 RT-PCR 검사 전 과정 |
 
-<details open>
-  <summary><b>Highlights / Proficiencies</b></summary>
+- **학력** 한양대학교 보건대학원 역학 및 보건통계전공, 2027년 2월 석사 학위 수여 예정
+- **발표** 2026 대한직업환경의학회 가을학술대회 포스터 (1저자)
+- **면허** 임상병리사
 
-<br>
+## 프로젝트
 
-**Highlights**
+| 프로젝트 | 내용 | 기술 |
+| :--- | :--- | :--- |
+| **[SciJerry Literature Reviewer LITE](https://github.com/jxewonkim/SciJerry-Literature-Reviewer-LITE-)** | 논문 PDF에서 연구 설계, 방법론, STROBE 항목을 뽑아 한국어와 영어로 정리하는 웹 도구 | Python, Flask, Gemini |
+| **[DevSift](https://github.com/jxewonkim/devsift)** | 개발 캐시가 차지한 저장 공간을 분석하고 정리 판단의 근거를 보여 주는 macOS 도구 (개발 중) | Swift, SwiftUI |
+| **[CHEDDAR](https://apps.apple.com/kr/app/id6800428180)** | 커플, 친구, 가족이 함께 쓰는 공유 가계부 iOS 앱. 2026년 9월 App Store 출시 | Swift, SwiftUI, Supabase |
+| **[INHWA 인화](https://apps.apple.com/kr/app/id6812630401)** | 네 컷 사진과 영상을 날짜와 장소별로 모아 두는 공유 사진첩 iOS 앱. 2026년 10월 App Store 출시 | Swift, SwiftUI, Supabase |
 
-- ⭐ Earned a master's degree in Public Health, with research experience in occupational and environmental medicine.
-- ⭐ Studied cancer incidence among workers in an Occupational and Environmental Medicine laboratory.
-- ⭐ Work primarily with R / RStudio and SAS for statistical analysis.
-- ⭐ Built **SciJerry Literature Reviewer LITE**, an AI-assisted PDF literature review tool for paper analysis, methodology review, and STROBE-based summaries.
-- ⭐ Developing **DevSift**, a native macOS tool for understanding development-related storage and reviewing cleanup decisions.
+앱과 도구는 AI 코딩 에이전트를 활용해 만듭니다. CHEDDAR와 INHWA의 소스 코드는 비공개입니다.
 
-**Proficiencies**
-
-- 📊 **Statistics & Analysis:** R, RStudio, SAS
-- 🔬 **Research:** Public health, occupational and environmental health, cancer incidence among workers
-- 💻 **App Development:** AI-assisted development with Python, Flask, Swift, and SwiftUI
-- 🧠 **AI & Research Tools:** AI-assisted literature review, PDF text processing, research workflow tools
-- 🔧 **Collaboration & Tools:** Git, GitHub, macOS
-
-</details>
-
-<br>
-
-### 🛠 Tools I use
+## 기술
 
 <p>
   <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/RStudio-75AADB?style=flat-square&amp;logo=rstudioide&amp;logoColor=white" alt="RStudio">
   <img src="https://img.shields.io/badge/SAS-0062CC?style=flat-square" alt="SAS">
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/SwiftUI-2563EB?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="SwiftUI">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-334155?style=flat-square&amp;logo=flask&amp;logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&amp;logo=numpy&amp;logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&amp;logo=swift&amp;logoColor=white" alt="Swift">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/macOS-171717?style=flat-square&amp;logo=apple&amp;logoColor=white" alt="macOS">
 </p>
 
-<br>
-
-### 🚀 Selected projects
-
-| Project | What I'm building |
-| :--- | :--- |
-| **[DevSift](https://github.com/jxewonkim/devsift)**<br><sub>Swift · SwiftUI · macOS</sub> | 개발자와 AI 빌더를 위한 로컬 저장 공간 분석 도구. 파일의 역할과 정리 판단 근거를 설명하는 앱을 개발하고 있습니다. |
-| **[SciJerry Literature Reviewer LITE](https://github.com/jxewonkim/SciJerry-Literature-Reviewer-LITE-)**<br><sub>Python · Flask · Gemini</sub> | PDF 논문을 업로드해 종합 분석, 연구 방법론 검토, STROBE 체크리스트 기반 정리를 돕는 연구 보조 도구입니다. |
+- **분석** 자료 정제와 품질 점검, 코호트 연구, 시간가변 Cox 모형, 민감도 분석
+- **데이터 관리** 인체유래물은행 운영, SOP 작성, IRB와 분양 심의 행정, 임상정보 익명화 절차
 
 <details>
-  <summary><b>조금 더 자세히 보기</b></summary>
+  <summary>GitHub 활동 통계</summary>
 
 <br>
-
-**DevSift**<br>
-파일의 크기뿐 아니라 개발 캐시의 구조와 프로젝트 맥락을 살펴보는 macOS 도구를 만들고 있습니다. 로컬 처리와 설명 가능한 판단, 사용자가 확인하는 정리 과정을 중요하게 생각합니다. 현재 개발 중인 프로젝트입니다.
-
-**SciJerry**<br>
-PDF에서 추출한 논문 텍스트를 바탕으로 AI 분석 결과를 한국어와 영어로 제공합니다. 논문 내용을 살펴보는 보조 도구이며, 결과는 원문과 함께 확인하도록 사용합니다.
-
-</details>
-
-<br>
-
-### 📌 GitHub activity
 
 <p>
   <a href="https://gist.github.com/jxewonkim/3a07352ee738810e9bb77f97e1c93641"><picture>
@@ -101,8 +69,6 @@ PDF에서 추출한 논문 텍스트를 바탕으로 AI 분석 결과를 한국�
 
 <br><br>
 
-### 🌱 Contribution landscape
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
   <img src="./profile-3d-contrib/profile-green.svg" width="100%" alt="jxewonkim의 GitHub 활동을 보여주는 3D 기여 그래프">
@@ -110,6 +76,4 @@ PDF에서 추출한 논문 텍스트를 바탕으로 AI 분석 결과를 한국�
 
 <sub>GitHub 활동을 매일 자동으로 갱신합니다.</sub>
 
-<br><br>
-
-<p align="center"><sub>Build something useful. Keep making it better.</sub></p>
+</details>
