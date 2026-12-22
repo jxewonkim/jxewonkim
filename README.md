@@ -27,12 +27,13 @@
 
 | 프로젝트 | 내용 | 기술 |
 | :--- | :--- | :--- |
+| **[rwe-cohort-demo](https://github.com/jxewonkim/rwe-cohort-demo)** | 모의 진료자료로 약물 복용과 이상반응을 분석한 예제. 심어 둔 자료 오류를 찾아 정제하고, 노출을 잘못 정의한 모형과 시간가변 Cox 모형의 추정치를 참값과 비교 | R, survival, ggplot2 |
 | **[SciJerry Literature Reviewer LITE](https://github.com/jxewonkim/SciJerry-Literature-Reviewer-LITE-)** | 논문 PDF에서 연구 설계, 방법론, STROBE 항목을 뽑아 한국어와 영어로 정리하는 웹 도구 | Python, Flask, Gemini |
 | **[DevSift](https://github.com/jxewonkim/devsift)** | 개발 캐시가 차지한 저장 공간을 분석하고 정리 판단의 근거를 보여 주는 macOS 도구 (개발 중) | Swift, SwiftUI |
 | **[CHEDDAR](https://apps.apple.com/kr/app/id6800428180)** | 커플, 친구, 가족이 함께 쓰는 공유 가계부 iOS 앱. 2026년 9월 App Store 출시 | Swift, SwiftUI, Supabase |
 | **[INHWA 인화](https://apps.apple.com/kr/app/id6812630401)** | 네 컷 사진과 영상을 날짜와 장소별로 모아 두는 공유 사진첩 iOS 앱. 2026년 10월 App Store 출시 | Swift, SwiftUI, Supabase |
 
-앱과 도구는 AI 코딩 에이전트를 활용해 만듭니다. CHEDDAR와 INHWA의 소스 코드는 비공개입니다.
+분석 예제, 앱, 도구는 AI 코딩 에이전트를 활용해 만듭니다. CHEDDAR와 INHWA의 소스 코드는 비공개입니다.
 
 ## 기술
 
