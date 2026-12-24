@@ -1,6 +1,7 @@
 # 김재원 · Jaewon Kim
 
-임상병리사로 일하다 보건의료 데이터 연구원이 됐습니다. 명지병원에서는 검체 정보와 진료 기록을 연결했고, 지금은 한양대학교 직업환경의학연구실에서 **근로자의 고용 이력과 암 발생의 관계**를 연구합니다.
+임상병리사 면허 취득 후 현재는 보건의료 데이터를 분석하는 연구원입니다. 
+명지병원에서는 검체 정보와 진료 기록을 연결했고, 지금은 한양대학교 직업환경의학연구실에서 **근로자의 고용 이력과 암 발생의 관계**를 연구합니다.
 
 **[포트폴리오 보기 (PDF · 14쪽)](https://github.com/jxewonkim/jxewonkim/blob/main/portfolio/Kim_Jaewon_Portfolio.pdf)** · [PDF 내려받기](https://github.com/jxewonkim/jxewonkim/raw/main/portfolio/Kim_Jaewon_Portfolio.pdf) · [jxewon.kim@gmail.com](mailto:jxewon.kim@gmail.com)
 
