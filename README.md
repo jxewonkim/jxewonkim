@@ -87,5 +87,3 @@
 </picture>
 
 </details>
-
-<sub>프로젝트 개발에 AI 코딩 에이전트를 활용했습니다. CHEDDAR와 인화의 소스 코드는 비공개입니다.</sub>
