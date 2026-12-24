@@ -11,6 +11,16 @@
 
 📮 jxewon.kim@gmail.com
 
+## 포트폴리오
+
+**[포트폴리오 보기 (PDF, 14쪽)](https://github.com/jxewonkim/jxewonkim/blob/main/portfolio/Kim_Jaewon_Portfolio.pdf)** · [내려받기](https://github.com/jxewonkim/jxewonkim/raw/main/portfolio/Kim_Jaewon_Portfolio.pdf)
+
+<p>
+  <a href="https://github.com/jxewonkim/jxewonkim/blob/main/portfolio/Kim_Jaewon_Portfolio.pdf"><img src="./assets/portfolio-05.png" width="32%" alt="포트폴리오 5쪽: 명지병원 임상 데이터뱅크 구축"></a>
+  <a href="https://github.com/jxewonkim/jxewonkim/blob/main/portfolio/Kim_Jaewon_Portfolio.pdf"><img src="./assets/portfolio-09.png" width="32%" alt="포트폴리오 9쪽: 시간가변 Cox 모형 연구설계"></a>
+  <a href="https://github.com/jxewonkim/jxewonkim/blob/main/portfolio/Kim_Jaewon_Portfolio.pdf"><img src="./assets/portfolio-11.png" width="32%" alt="포트폴리오 11쪽: 해커톤과 빅콘테스트"></a>
+</p>
+
 ## 경력
 
 | 기간 | 소속 | 한 일 |

@@ -10,6 +10,7 @@ This repository powers https://github.com/jxewonkim.
 - Generated images are provided by https://github.com/yoshi389111/github-profile-3d-contrib.
 - Action dependencies are pinned to commits. Update the pins deliberately when upgrading.
 - No credentials or unverified career claims are included. The contact email and the App Store apps CHEDDAR and INHWA (private source) were added at the owner's request on 2026-12-22.
+- `portfolio/Kim_Jaewon_Portfolio.pdf` is the full portfolio, published at the owner's request on 2026-12-24. To update it, replace the file under the same name and refresh `assets/portfolio-*.png` (pages 5, 9, 11).
 - The degree is written as expected in February 2027. Change it after it is conferred.
 - Layout reference: https://github.com/yeuljliyn. Introduction and project descriptions are original and based on this account's public projects.
 
