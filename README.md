@@ -20,7 +20,7 @@
 
 [Swift 계산 코드](https://github.com/jxewonkim/deulsum-ios/blob/main/packages/ExposureCore/Sources/ExposureCore/ExposureCalculator.swift) · [30분 이동 예시](https://github.com/jxewonkim/deulsum-ios/blob/main/fixtures/synthetic/partial-coverage.json)
 
-### [비 오는 날의 지역 상권](https://github.com/jxewonkim/bigcontest-2026-rain-commerce) · 2026 빅콘테스트 팀장
+### [비 오는 날의 지역 상권](https://github.com/jxewonkim/bigcontest-2026-rain-commerce) · 2026 빅콘테스트 
 
 서울 강남구와 강원 춘천시에서 비가 하루 10mm 이상 내린 날의 카드 결제 건수를 분석했습니다. 경험적 베이즈 방법으로 보정한 결과, 공통 업종 **27개 중 24개**에서 춘천시의 감소율이 더 크게 추정됐습니다. 이 결과를 바탕으로 소상공인 지원 우선순위를 제안했습니다.
 
